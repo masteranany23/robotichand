@@ -34,7 +34,7 @@ PySerial
 
 Install dependencies:
 
-pip install opencv-python cvzone mediapipe pyserial
+pip install opencv-python cvzone mediapipe==0.10.9 pyserial
 
 Arduino
 
